@@ -11,6 +11,7 @@ import {
   FolderTree,
   Megaphone,
   BookOpen,
+  Gamepad2,
 } from "lucide-react";
 
 export interface NavItem {
@@ -77,6 +78,12 @@ export const navigation: NavItem[] = [
     href: "/console/broadcasts",
     icon: Megaphone,
     permission: "view_settings",
+  },
+  {
+    title: "Game quiz",
+    href: "/console/quiz",
+    icon: Gamepad2,
+    permission: "edit_settings",
   },
   {
     title: "API Docs",
