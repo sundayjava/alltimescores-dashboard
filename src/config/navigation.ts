@@ -10,7 +10,6 @@ import {
   Layers,
   FolderTree,
   Megaphone,
-  BookOpen,
   Gamepad2,
 } from "lucide-react";
 
@@ -84,11 +83,5 @@ export const navigation: NavItem[] = [
     href: "/console/quiz",
     icon: Gamepad2,
     permission: "edit_settings",
-  },
-  {
-    title: "API Docs",
-    href: "/docs/football-api",
-    icon: BookOpen,
-    permission: "view_settings",
   },
 ];
